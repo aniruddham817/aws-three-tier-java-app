@@ -11,6 +11,12 @@ DevOps learning project.
 - **Tier 3 (data):** RDS MySQL in isolated private subnets with no internet
   route
 
+## Screenshots
+
+![Java login app running locally (Temurin 17)](docs/screenshots/login-page.png)
+
+*Java login app running locally (Temurin 17).*
+
 ## Architecture
 
 ```mermaid
