@@ -1,0 +1,7 @@
+# Copy to terraform.tfvars and fill in real values.
+# terraform.tfvars is git-ignored - never commit passwords.
+aws_region     = "ap-south-1"
+app_jar_s3_uri = "s3://your-bucket/login-app.jar"
+demo_username  = "demo"
+demo_password  = "change-me"
+db_password    = "change-me-too"

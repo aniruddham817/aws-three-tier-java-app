@@ -1,0 +1,11 @@
+*.class
+out/
+*.jar
+.env
+.DS_Store
+terraform/.terraform/
+terraform/*.tfstate
+terraform/*.tfstate.*
+terraform/terraform.tfvars
+terraform/crash.log
+terraform/.terraform.lock.hcl
