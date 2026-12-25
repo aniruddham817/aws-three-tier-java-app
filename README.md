@@ -13,9 +13,21 @@ DevOps learning project.
 
 ## Screenshots
 
-![Java login app running locally (Temurin 17)](docs/screenshots/login-page.png)
+![Java login app running locally](docs/screenshots/login-page.png)
 
-*Java login app running locally (Temurin 17).*
+*Java login app running locally.*
+
+![Dashboard after login with the demo account, showing the serving instance](docs/screenshots/dashboard.png)
+
+*Dashboard after login with the demo account, showing the serving instance.*
+
+![Live /health response used by the ALB target group](docs/screenshots/health-check.png)
+
+*Live /health response used by the ALB target group.*
+
+![AWS three-tier architecture: ALB, private Auto Scaling app tier and private RDS](docs/screenshots/architecture.png)
+
+*AWS three-tier architecture: ALB, private Auto Scaling app tier and private RDS.*
 
 ## Architecture
 
