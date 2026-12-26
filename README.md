@@ -126,7 +126,8 @@ cp terraform/terraform.tfvars.example terraform/terraform.tfvars
 
 # 3. Provision
 cd terraform
-terraform init
+cp backend.hcl.example backend.hcl   # fill in your S3 bucket + DynamoDB lock table
+terraform init -backend-config=backend.hcl
 terraform plan
 terraform apply
 

@@ -7,6 +7,12 @@ terraform {
       version = "~> 5.0"
     }
   }
+
+  # Remote state: S3 + DynamoDB locking, configured per environment via
+  # backend.hcl (git-ignored). Copy backend.hcl.example to backend.hcl,
+  # fill in your bucket/table, then: terraform init -backend-config=backend.hcl
+  # For local validation only: terraform init -backend=false
+  backend "s3" {}
 }
 
 provider "aws" {
@@ -19,4 +25,10 @@ provider "aws" {
       Owner     = "aniruddham817"
     }
   }
+
+  # Remote state: S3 + DynamoDB locking, configured per environment via
+  # backend.hcl (git-ignored). Copy backend.hcl.example to backend.hcl,
+  # fill in your bucket/table, then: terraform init -backend-config=backend.hcl
+  # For local validation only: terraform init -backend=false
+  backend "s3" {}
 }
